@@ -39,9 +39,9 @@ Generated files are written to `outputs/`:
 
 | File | Content |
 |---|---|
-| `trajectory.csv` | Figure 4b: EIS-only estimates and physical references on the 30 min scoring grid, for observation schedule 0 |
-| `comparison.csv` | Figure 4c: four methods across ten schedules, each with 16 observations |
-| `observation_counts.csv` | Figure 4d: the same four methods across ten schedules at each of 2–32 observations |
+| `trajectory.csv` | EIS-only estimates and physical references on the 30 min scoring grid, using schedule 0 with 16 observations |
+| `comparison.csv` | MAE and RMSE for four methods across ten schedules with 16 observations each |
+| `observation_counts.csv` | MAE and RMSE for the same four methods at eight observation counts (2–32), with ten schedules per count |
 | `observation_schedules.csv` | Requested and actual physical-observation times |
 | `parameters.json` | Selected parameters and training details |
 | `summary.json` | Mean errors, relative improvements and verification results |

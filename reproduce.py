@@ -1,4 +1,4 @@
-"""Train the reported models and reproduce the numerical results in Figure 4."""
+"""Train on Li200 and evaluate equivalent pore-thickness estimates on Li100."""
 
 import os
 
