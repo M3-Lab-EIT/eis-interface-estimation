@@ -1,6 +1,6 @@
 # EIS Interface Estimation
 
-Reproduce the Li|LLZO|Li case in Figure 4: estimate equivalent pore-thickness changes from galvanostatic electrochemical impedance spectroscopy (GEIS), charge history and sparse dilatometry-derived references. Regressions are trained on Li200 and evaluated sequentially on Li100.
+Estimate equivalent pore-thickness changes in Li|LLZO|Li cells from galvanostatic electrochemical impedance spectroscopy (GEIS), charge history and sparse dilatometry-derived references. Regressions are trained on Li200 and evaluated sequentially on Li100.
 
 ## Setup
 
