@@ -4,7 +4,7 @@ Estimate equivalent pore-thickness changes in Li|LLZO|Li cells from galvanostati
 
 ## Setup
 
-Use Python 3.11–3.13. All required data are included. On macOS or Linux, run the following from the project folder:
+Use Python 3.11–3.13; check with `python3 --version`. If needed, replace `python3` below with the path to a supported interpreter. All required data are included. On macOS or Linux, run the following from the project folder:
 
 ```bash
 python3 -m venv .venv
@@ -51,8 +51,8 @@ Expected mean absolute error (MAE), averaged across ten schedules with 16 observ
 | Method | MAE (µm) |
 |---|---:|
 | History-only regression | 0.422770 |
-| EIS-only regression | 0.192307 |
 | Linear extrapolation | 0.250658 |
+| EIS-only regression | 0.192307 |
 | EIS-history fusion | 0.168975 |
 
 The observation count includes the initial reference. Each schedule uses different observation times on the same Li100 trajectory. Missing physical references remain blank in `trajectory.csv`; estimates continue through these gaps.

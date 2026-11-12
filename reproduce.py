@@ -1,5 +1,10 @@
 """Train on Li200 and evaluate equivalent pore-thickness estimates on Li100."""
 
+import sys
+
+if not (3, 11) <= sys.version_info[:2] <= (3, 13):
+    raise SystemExit("Use a Python 3.11–3.13 interpreter and install requirements.txt.")
+
 import os
 
 for variable in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
@@ -23,7 +28,7 @@ HISTORY = "History-only regression"
 EIS = "EIS-only regression"
 LINEAR = "Linear extrapolation"
 FUSION = "EIS-history fusion"
-METHODS = (HISTORY, EIS, LINEAR, FUSION)
+METHODS = (HISTORY, LINEAR, EIS, FUSION)
 COUNTS = (2, 4, 6, 8, 12, 16, 24, 32)
 
 
@@ -201,7 +206,7 @@ def run(output):
                       initial_rate_um_per_mAh_cm2=starting_rate,
                       selected_parameters=choices)
     (output / "parameters.json").write_text(json.dumps(parameters, indent=2) + "\n")
-    print(comparison.groupby("model").mae_um.mean().rename("MAE (um)").to_string(), flush=True)
+    print(comparison.groupby("model").mae_um.mean().reindex(METHODS).rename("MAE (um)").to_string(), flush=True)
     print(f"Verification passed. Results: {output}", flush=True)
 
 
