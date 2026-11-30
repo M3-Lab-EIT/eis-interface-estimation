@@ -61,4 +61,4 @@ The observation count includes the initial reference. Each schedule uses differe
 
 `reproduce.py` runs the analysis, and `reproduce.ipynb` provides the notebook entry. `model.py` implements preprocessing, regression and physical updates. `reference.json` contains input checksums and expected metrics used for verification. Data formats, processing and attribution are documented in [data/README.md](data/README.md).
 
-Source: Schall, T. A., [Operando Dilatometry and GEIS Data](https://doi.org/10.22029/jlupub-21088) (2026), accompanying Schall et al., [*Small* **21**, e2505053](https://doi.org/10.1002/smll.202505053) (2025).
+Schall et al. originally reported the two Li|LLZO|Li experiments in [*Small* (2025)](https://doi.org/10.1002/smll.202505053). The corresponding data are available in [Schall’s public dataset (2026)](https://doi.org/10.22029/jlupub-21088).
